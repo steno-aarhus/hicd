@@ -16,3 +16,15 @@ title: "Publications"
 
 **Inequalities in healthcare utilisation among adults with type 2 diabetes** <br>
 <https://pubmed.ncbi.nlm.nih.gov/37890705/>
+
+
+**Trust in large language model-based solutions in healthcare among people with and without diabetes: a cross-sectional survey from the Health in Central Denmark cohort** <br>
+<https://pubmed.ncbi.nlm.nih.gov/42712281/>
+
+
+**Changes in public perception of artificial intelligence in healthcare after exposure to ChatGPT** <br>
+<https://pubmed.ncbi.nlm.nih.gov/41290943/>
+
+
+**Perception of artificial intelligence-based solutions in healthcare among people with and without diabetes: A cross-sectional survey from the health in Central Denmark cohort** <br>
+<https://www.sciencedirect.com/science/article/pii/S2666970622000646>
