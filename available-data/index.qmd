@@ -39,7 +39,6 @@ The following information was collected through questionnaire in 2024:
 * Patient Activation Measure (PAM)
 * Perception of AI
 * Personality
-* Social network
 * Sleeping problems
 * Symptoms and diseases (Stomach, respiratory, pain, sexual dysfunktion, comorbidities)
 * Taste and smell
