@@ -6,7 +6,7 @@ description: "The data available in HICD"
 ## Questionnaire data
 The following information was collected through questionnaire in 2020: 
 
-* Anthropometrics (BMI, blood pressure)
+* Anthropometrics (height, weight, blood pressure)
 * Dental health
 * Diabetes distress (PAID)
 * Diabetes-specific problems and motivation
@@ -16,6 +16,7 @@ The following information was collected through questionnaire in 2020:
 * Health behavior (Smoking, alcohol, leisure time activity level)
 * Mental well-being (WHO5)
 * Patient Activation Measure (PAM)
+* Self rated health (SF12) 
 * Social network
 * Sleeping problems
 * Symptoms and diseases (Stomach, respiratory, pain, sexual dysfunktion, comorbidities)
@@ -23,22 +24,25 @@ The following information was collected through questionnaire in 2020:
 
 The following information was collected through questionnaire in 2024:
 
-* Anthropometrics (BMI, blood pressure)
+* Anthropometrics (height, weight)
+* Bodily distress syndrome (BDS)
 * Dental health
 * Diabetes distress (PAID)
 * Diabetes-specific problems and motivation
 * Diabetic status
 * Diet
 * Dyspnoea
-* Fertility (miscarriagesm abortions, contraceptives)
+* Fertility (miscarriages, abortions, PCOS, fertility, treatment)
 * Health behavior (Smoking, alcohol, leisure time activity level)
 * Health litteracy
+* Loneliness (TILS)
 * Loss of muscle mass and strength (SARC-F)
 * Mental well-being (WHO5)
 * Multimorbidity Treatment Burden (MTBQ)
 * Patient Activation Measure (PAM)
 * Perception of AI
 * Personality
+* Satisfaction with life (SWLS)
 * Sleeping problems
 * Symptoms and diseases (Stomach, respiratory, pain, sexual dysfunktion, comorbidities)
 * Taste and smell
